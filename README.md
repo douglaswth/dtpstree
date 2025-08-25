@@ -49,7 +49,7 @@ pkg install dtpstree
 ### pkgsrc (NetBSD)
 
 On NetBSD or other systems using pkgsrc, you can install it from the port
-[sysutils/dtpstree](http://cvsweb.netbsd.org/bsdweb.cgi/pkgsrc/sysutils/dtpstree/):
+[sysutils/dtpstree](https://cvsweb.netbsd.org/bsdweb.cgi/pkgsrc/sysutils/dtpstree/):
 
 ```bash
 cd /usr/pkgsrc/sysutils/dtpstree
@@ -66,7 +66,7 @@ pkg_add dtpstree
 ### OpenBSD
 
 On OpenBSD, you can install it from the port
-[sysutils/dtpstree](http://cvsweb.openbsd.org/cgi-bin/cvsweb/ports/sysutils/dtpstree/):
+[sysutils/dtpstree](https://cvsweb.openbsd.org/cgi-bin/cvsweb/ports/sysutils/dtpstree/):
 
 ```bash
 cd /usr/ports/sysutils/dtpstree
