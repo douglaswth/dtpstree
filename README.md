@@ -66,7 +66,7 @@ pkg_add dtpstree
 ### OpenBSD
 
 On OpenBSD, you can install it from the port
-[sysutils/dtpstree](https://cvsweb.openbsd.org/cgi-bin/cvsweb/ports/sysutils/dtpstree/):
+[sysutils/dtpstree](https://cvsweb.openbsd.org/ports/sysutils/dtpstree/):
 
 ```bash
 cd /usr/ports/sysutils/dtpstree
