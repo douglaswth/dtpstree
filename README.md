@@ -140,5 +140,5 @@ Options:
 [dtpstree-1.0.3.tar.xz]: https://dl.douglasthrift.net/dtpstree/dtpstree-1.0.3.tar.xz
 [Git repository]: https://git.douglasthrift.net/douglas/dtpstree
 [GitHub]: https://github.com/douglaswth/dtpstree
-[Debian GNU/kFreeBSD]: https://www.debian.org/ports/kfreebsd-gnu/
+[Debian GNU/kFreeBSD]: https://wiki.debian.org/Debian_GNU/kFreeBSD
 [apt.douglasthrift.net]: https://apt.douglasthrift.net/
