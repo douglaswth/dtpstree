@@ -32,7 +32,7 @@ there.
 ### FreeBSD
 
 On FreeBSD, you can install it from the port
-[sysutils/dtpstree](https://svnweb.freebsd.org/ports/head/sysutils/dtpstree/):
+[sysutils/dtpstree](https://cgit.freebsd.org/ports/tree/sysutils/dtpstree):
 
 ```bash
 cd /usr/ports/sysutils/dtpstree
@@ -130,7 +130,7 @@ Options:
   USER, --user=USER           show only trees rooted at processes of USER
 ```
 
-[PSmisc]: https://psmisc.sourceforge.net/
+[PSmisc]: https://gitlab.com/psmisc/psmisc
 [FreeBSD]: https://www.freebsd.org/
 [NetBSD]: https://www.netbsd.org/
 [OpenBSD]: https://www.openbsd.org/
